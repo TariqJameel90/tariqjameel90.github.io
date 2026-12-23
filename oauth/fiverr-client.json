@@ -1,0 +1,16 @@
+{
+  "client_id": "https://tariqjameel90.github.io/oauth/fiverr-client.json",
+  "client_name": "Muse for Tariq Jameel",
+  "redirect_uris": [
+    "https://agent.meta.ai/api/hatch/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "inbox_read inbox_write order_read seller_read gig_read portfolio_read"
+}
